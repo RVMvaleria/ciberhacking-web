@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciberhacking: Prevención y Solución</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: "Times New Roman", Times, serif; background: #f7f1ff; color: #2c183f; line-height: 1.7; }
+        header { background: linear-gradient(135deg, #21002f, #4b006e, #7b1fa2); color: white; padding: 55px 10%; text-align: center; }
+        header h1 { font-size: 46px; margin-bottom: 15px; letter-spacing: 1px; }
+        header p { font-size: 21px; max-width: 850px; margin: auto; }
+        nav { background: #2d0144; padding: 15px 8%; position: sticky; top: 0; z-index: 1000; box-shadow: 0 5px 18px rgba(0,0,0,0.25); }
+        nav ul { display: flex; justify-content: center; flex-wrap: wrap; gap: 16px; list-style: none; }
+        nav a { color: #f5e9ff; text-decoration: none; font-size: 17px; padding: 8px 12px; border-radius: 20px; transition: 0.3s; }
+        nav a:hover { background: #8e24aa; color: white; }
+        .contenedor { width: 86%; max-width: 1200px; margin: 35px auto; }
+        section { background: white; margin-bottom: 35px; padding: 35px; border-radius: 22px; box-shadow: 0 8px 22px rgba(68,0,95,0.15); border-left: 8px solid #7b1fa2; }
+        section h2 { color: #4b006e; font-size: 32px; margin-bottom: 18px; border-bottom: 2px solid #d9b3ff; padding-bottom: 10px; }
+        section h3 { color: #65008a; font-size: 24px; margin-top: 20px; margin-bottom: 10px; }
+        p { font-size: 19px; margin-bottom: 14px; }
+        .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 22px; margin-top: 20px; }
+        .tarjeta { background: #fbf7ff; border: 1px solid #dec2f2; border-radius: 18px; padding: 22px; box-shadow: 0 4px 12px rgba(92,0,130,0.08); transition: 0.3s; }
+        .tarjeta:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(92,0,130,0.18); }
+        .tarjeta h3 { margin-top: 0; color: #5b007d; }
+        ul, ol { margin-left: 25px; font-size: 19px; }
+        li { margin-bottom: 10px; }
+        .resaltado { background: #f1ddff; padding: 18px; border-radius: 15px; border-left: 6px solid #8e24aa; margin: 20px 0; font-size: 19px; }
+        .recursos a { color: #5e0085; font-weight: bold; text-decoration: none; }
+        .recursos a:hover { text-decoration: underline; }
+        form { background: #fbf7ff; padding: 25px; border-radius: 18px; border: 1px solid #dec2f2; }
+        label { display: block; font-size: 19px; margin-top: 18px; margin-bottom: 6px; color: #3b0053; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 12px; font-family: "Times New Roman", Times, serif; font-size: 18px; border: 1px solid #b77ad1; border-radius: 12px; outline: none; }
+        input:focus, select:focus, textarea:focus { border-color: #6a008f; box-shadow: 0 0 8px rgba(106,0,143,0.25); }
+        button { background: #5c007f; color: white; padding: 14px 28px; border: none; border-radius: 25px; margin-top: 22px; font-size: 19px; font-family: "Times New Roman", Times, serif; cursor: pointer; transition: 0.3s; }
+        button:hover { background: #330047; }
+        #mensajeEncuesta { margin-top: 18px; padding: 16px; border-radius: 12px; background: #ead3ff; color: #3b0053; display: none; font-size: 19px; }
+        footer { background: #21002f; color: white; text-align: center; padding: 30px 10%; margin-top: 40px; }
+        footer p { font-size: 17px; }
+        @media (max-width: 700px) { header h1 { font-size: 34px; } header p { font-size: 18px; } section { padding: 25px; } section h2 { font-size: 27px; } nav ul { gap: 8px; } nav a { font-size: 15px; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ciberhacking: Prevención y Solución</h1>
+        <p>Página informativa sobre los principales riesgos del ciberhacking, sus formas de ataque y las acciones básicas para proteger la información digital.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#ataques">Tipos de ataques</a></li>
+            <li><a href="#prevenir">Prevención</a></li>
+            <li><a href="#victima">Si fui víctima</a></li>
+            <li><a href="#buenas">Buenas prácticas</a></li>
+            <li><a href="#recursos">Recursos</a></li>
+            <li><a href="#encuesta">Encuesta</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor">
+        <section id="inicio">
+            <h2>1. Inicio: ¿Qué es el ciberhacking?</h2>
+            <p>El ciberhacking es el uso de conocimientos informáticos para acceder, manipular, dañar o robar información de sistemas digitales, cuentas, redes, computadoras o teléfonos. Cuando se realiza sin autorización, puede afectar la privacidad, la seguridad y la información de las personas.</p>
+            <p>Este problema puede presentarse en la vida diaria por medio de correos falsos, enlaces sospechosos, aplicaciones dañinas, robo de contraseñas, virus o páginas fraudulentas. Por eso es importante aprender a identificar los riesgos y aplicar medidas básicas de protección.</p>
+            <div class="resaltado"><strong>Objetivo de esta página:</strong> informar de forma clara sobre métodos para prevenir y solucionar actos de ciberhacking.</div>
+        </section>
+
+        <section id="ataques">
+            <h2>2. Tipos de ataques</h2>
+            <p>Existen distintos tipos de ataques digitales. Algunos se basan en engañar al usuario, otros infectan el dispositivo y otros buscan robar cuentas o información personal.</p>
+            <div class="tarjetas">
+                <div class="tarjeta"><h3>Phishing</h3><p>Es un engaño mediante correos, mensajes o páginas falsas. El atacante se hace pasar por una empresa, banco, red social o institución para robar datos.</p></div>
+                <div class="tarjeta"><h3>Malware</h3><p>Es un programa malicioso que puede dañar archivos, robar información, espiar actividades o controlar el dispositivo sin permiso.</p></div>
+                <div class="tarjeta"><h3>Ransomware</h3><p>Bloquea o cifra archivos y exige un pago para recuperarlos. Puede afectar computadoras personales, empresas e instituciones.</p></div>
+                <div class="tarjeta"><h3>Spyware</h3><p>Espía la actividad del usuario. Puede obtener datos personales, historial de navegación, contraseñas o información privada.</p></div>
+                <div class="tarjeta"><h3>Keyloggers</h3><p>Registran lo que una persona escribe en el teclado. Con esto pueden robar contraseñas, correos, datos bancarios o accesos a redes sociales.</p></div>
+                <div class="tarjeta"><h3>Robo de cuentas</h3><p>Ocurre cuando un atacante obtiene acceso a una cuenta personal, como correo, redes sociales, plataformas escolares o servicios digitales.</p></div>
+            </div>
+        </section>
+
+        <section id="prevenir">
+            <h2>3. Cómo prevenir ataques</h2>
+            <p>La prevención es la mejor forma de reducir el riesgo de ser víctima de ciberhacking. No se necesita ser experto para aplicar medidas básicas de seguridad.</p>
+            <ul>
+                <li><strong>Usar contraseñas seguras:</strong> combinar letras, números y símbolos. Evitar fechas de nacimiento o nombres fáciles.</li>
+                <li><strong>No repetir contraseñas:</strong> usar una contraseña diferente para cada cuenta importante.</li>
+                <li><strong>Activar doble autenticación:</strong> agregar una segunda verificación, como código por aplicación o mensaje.</li>
+                <li><strong>Usar antivirus:</strong> mantener una herramienta de protección activa y actualizada.</li>
+                <li><strong>Actualizar dispositivos:</strong> instalar actualizaciones de seguridad en celulares, computadoras y aplicaciones.</li>
+                <li><strong>Hacer respaldos:</strong> guardar copias de archivos importantes en la nube o en dispositivos externos seguros.</li>
+                <li><strong>Evitar descargas inseguras:</strong> descargar aplicaciones solo desde tiendas oficiales o páginas confiables.</li>
+            </ul>
+        </section>
+
+        <section id="victima">
+            <h2>4. Qué hacer si fui víctima</h2>
+            <p>Si una persona sospecha que fue víctima de un ataque digital, debe actuar rápido para reducir el daño y proteger su información.</p>
+            <ol>
+                <li><strong>Cambiar contraseñas:</strong> empezar por correo electrónico, redes sociales, bancos y plataformas importantes.</li>
+                <li><strong>Cerrar sesiones abiertas:</strong> revisar dispositivos conectados y cerrar los que no reconozca.</li>
+                <li><strong>Activar la verificación en dos pasos:</strong> esto dificulta que el atacante vuelva a entrar.</li>
+                <li><strong>Revisar movimientos extraños:</strong> verificar correos enviados, compras, mensajes o publicaciones no realizadas.</li>
+                <li><strong>Analizar el dispositivo:</strong> usar antivirus o herramientas de seguridad para detectar malware.</li>
+                <li><strong>Reportar el incidente:</strong> avisar a la plataforma afectada o a la institución correspondiente.</li>
+                <li><strong>Guardar evidencias:</strong> capturas, correos o mensajes pueden servir para reportes posteriores.</li>
+            </ol>
+            <div class="resaltado">Si el ataque afecta información bancaria o datos personales importantes, se recomienda contactar de inmediato a la institución correspondiente.</div>
+        </section>
+
+        <section id="buenas">
+            <h2>5. Buenas prácticas digitales</h2>
+            <p>Las buenas prácticas digitales ayudan a usar internet de forma más segura. Muchas amenazas pueden evitarse con hábitos sencillos.</p>
+            <div class="tarjetas">
+                <div class="tarjeta"><h3>No abrir enlaces sospechosos</h3><p>Antes de entrar a un enlace, revisar quién lo envía y si la dirección parece confiable.</p></div>
+                <div class="tarjeta"><h3>No descargar de fuentes desconocidas</h3><p>Los archivos y aplicaciones no oficiales pueden contener virus o programas espía.</p></div>
+                <div class="tarjeta"><h3>Revisar permisos de aplicaciones</h3><p>No todas las aplicaciones necesitan acceso a cámara, contactos, micrófono o ubicación.</p></div>
+                <div class="tarjeta"><h3>Mantener todo actualizado</h3><p>Las actualizaciones corrigen fallas de seguridad que pueden ser usadas por atacantes.</p></div>
+            </div>
+        </section>
+
+        <section id="recursos" class="recursos">
+            <h2>6. Recursos de apoyo</h2>
+            <p>Estos enlaces llevan a fuentes confiables en español sobre ciberseguridad, prevención de ataques y protección de la información.</p>
+            <ul>
+                <li><a href="https://www.incibe.es/sites/default/files/docs/guia-ciberataques/osi-guia-ciberataques.pdf" target="_blank">INCIBE - Guía de ciberataques</a></li>
+                <li><a href="https://www.incibe.es/aprendeciberseguridad/phishing" target="_blank">INCIBE - Información sobre phishing</a></li>
+                <li><a href="https://www.incibe.es/sites/default/files/contenidos/guias/doc/guia_glosario_ciberseguridad_2021.pdf" target="_blank">INCIBE - Glosario de términos de ciberseguridad</a></li>
+                <li><a href="https://www.gob.mx/cms/uploads/attachment/file/841520/10082020_Gui_a_de_ciberseguridad_en_apoyo_a_la_educacio_n_-_VF_para_publicar.pdf" target="_blank">Gobierno de México - Guía de ciberseguridad en apoyo a la educación</a></li>
+                <li><a href="https://www.icat.unam.mx/wp-content/uploads/2022/09/Vigilancia_Tecnologica_en_Ciberseguridad_Boletin.pdf" target="_blank">UNAM - Vigilancia tecnológica en ciberseguridad</a></li>
+            </ul>
+        </section>
+
+        <section id="encuesta">
+            <h2>7. Formulario o encuesta</h2>
+            <p>Esta encuesta ayuda a conocer si la página fue útil para el usuario. También permite ajustar la investigación y mejorar el prototipo.</p>
+            <form id="formEncuesta">
+                <label for="nombre">Nombre opcional:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Puedes dejarlo en blanco">
+                <label for="utilidad">¿La página te ayudó a entender mejor el ciberhacking?</label>
+                <select id="utilidad" name="utilidad" required><option value="">Selecciona una opción</option><option value="Sí">Sí</option><option value="No">No</option><option value="Más o menos">Más o menos</option></select>
+                <label for="dosPasos">¿Sabías qué era la verificación en dos pasos antes de leer esta página?</label>
+                <select id="dosPasos" name="dosPasos" required><option value="">Selecciona una opción</option><option value="Sí">Sí</option><option value="No">No</option></select>
+                <label for="respaldos">¿Realizas respaldos de tu información importante?</label>
+                <select id="respaldos" name="respaldos" required><option value="">Selecciona una opción</option><option value="Sí">Sí</option><option value="No">No</option><option value="A veces">A veces</option></select>
+                <label for="despuesAtaque">¿Sabes qué hacer si sufres un ataque digital?</label>
+                <select id="despuesAtaque" name="despuesAtaque" required><option value="">Selecciona una opción</option><option value="Sí">Sí</option><option value="No">No</option><option value="Tengo una idea básica">Tengo una idea básica</option></select>
+                <label for="webUtil">¿Crees que una página web como esta es útil para prevenir ataques?</label>
+                <select id="webUtil" name="webUtil" required><option value="">Selecciona una opción</option><option value="Sí">Sí</option><option value="No">No</option><option value="Podría mejorar">Podría mejorar</option></select>
+                <label for="comentario">Comentario o sugerencia:</label>
+                <textarea id="comentario" name="comentario" rows="4" placeholder="Escribe tu opinión sobre la página"></textarea>
+                <button type="submit">Enviar respuesta</button>
+                <div id="mensajeEncuesta">Gracias por responder. Tu opinión ayuda a mejorar el prototipo de investigación.</div>
+            </form>
+        </section>
+
+        <section>
+            <h2>Ajustes para mejorar la investigación</h2>
+            <p>Para que el proyecto tenga mejores resultados, se recomienda realizar los siguientes ajustes:</p>
+            <ul>
+                <li>Aumentar el tamaño de la muestra.</li>
+                <li>Agregar preguntas sobre verificación en dos pasos.</li>
+                <li>Agregar preguntas sobre respaldo de información.</li>
+                <li>Preguntar si los usuarios saben qué hacer después de un ataque.</li>
+                <li>Medir si una página web sería útil para ellos.</li>
+                <li>Comparar resultados antes y después de consultar la página web.</li>
+            </ul>
+            <div class="resaltado">Este prototipo convierte la investigación en una solución práctica, porque no solo estudia el problema, sino que también informa y ayuda a prevenir.</div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto de investigación sobre ciberhacking y seguridad digital.</p>
+        <p>Diseño web educativo con enfoque preventivo.</p>
+    </footer>
+
+    <script>
+        const formulario = document.getElementById("formEncuesta");
+        const mensaje = document.getElementById("mensajeEncuesta");
+        formulario.addEventListener("submit", function(event) {
+            event.preventDefault();
+            mensaje.style.display = "block";
+            formulario.reset();
+        });
+    </script>
+</body>
+</html>
